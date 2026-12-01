@@ -1,7 +1,7 @@
 {
-  "latest": "2.3.0.0",
-  "sha256": "A532238210205EA50FE70CC9999B64BC79B19567F046CFE7D35F8AFA20EE657C",
-  "notes": "v2.3.0：新增 PLM 属性批量匹配与反写，支持 Excel/CSV 和 CAXA PLM 数据源。",
-  "url_gitee": "https://gitee.com/rochuangpeng/ROC_Toolbox_Release/releases/download/caxa3d-v2.3.0/ROC_Toolbox_CAXA3D_v2.3.0.zip",
-  "url_github": "https://github.com/RocHuangp/ROC_Toolbox_CAXA3D_Release/releases/download/v2.3.0/ROC_Toolbox_CAXA3D_v2.3.0.zip"
+    "latest":  "2.4.0.0",
+    "sha256":  "ED7828166777CFE0FEFDD4EFD2EE80E98D4733DE0E2F63172661D9B7FD8CD0F7",
+    "notes":  "v2.4.0：新增曲面限制链、提取曲面、曲线限制链与提取外壳（生成曲面零件并组成装配体，可选压缩/删除/保留原始实体），各耗时操作新增进度窗口。",
+    "url_gitee":  "https://gitee.com/rochuangpeng/ROC_Toolbox_Release/releases/download/caxa3d-v2.4.0/ROC_Toolbox_CAXA3D_v2.4.0.zip",
+    "url_github":  "https://github.com/RocHuangp/ROC_Toolbox_CAXA3D_Release/releases/download/v2.4.0/ROC_Toolbox_CAXA3D_v2.4.0.zip"
 }

@@ -14,11 +14,18 @@ EXB转PDF
 
 ## 下载
 
-当前最新版本：v2.2.0（前往 [Releases](../../releases) 查看全部版本）：
+当前最新版本：v2.3.0（前往 [Releases](../../releases) 查看全部版本）：
 
 - `ROC_Toolbox_CAXA3D_vX.Y.Z.zip` —— 安装包
 - `ROC_Toolbox_CAXA3D_vX.Y.Z.zip.sha256.txt` —— SHA-256 校验值
 
+## v2.3.0 更新
+
+- 新增“PLM属性反写”：支持 Excel/CSV 物料表和 CAXA PLM 两种数据源
+- 支持批量匹配、候选确认、按需勾选及 CAXA 定制属性反写
+- 支持空值覆盖开关、回读校验、最近批次撤销、清空编码和 CSV 报告
+- 新增属性映射、PLM 缓存及当前 Windows 用户密码加密保存
+- 安装与在线更新保留现有关键词、属性映射和 PLM 登录配置
 ## v2.2.0 更新
 
 - “打开”对话框新增文件名检索：列表下方输入关键字即可在当前文件夹中搜索
@@ -55,7 +62,7 @@ v1.3.6 起支持**在线更新**：启动 CAXA 后自动静默检查（24 小时
 ## 文件校验
 
 ```powershell
-certutil -hashfile ROC_Toolbox_CAXA3D_v2.2.0.zip SHA256
+certutil -hashfile ROC_Toolbox_CAXA3D_v2.3.0.zip SHA256
 ```
 
 ## 说明

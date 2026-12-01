@@ -1,7 +1,7 @@
 {
-  "latest": "2.2.0.0",
-  "sha256": "59D466B26351E7842078B97F4B4222B378E7E1C2E5930D81EC84C6024364CA38",
-  "notes": "v2.2.0：打开对话框新增文件名检索；在线更新流程优化，确认后自动关闭 CAXA 并安装。",
-  "url_gitee": "https://gitee.com/rochuangpeng/ROC_Toolbox_Release/releases/download/caxa3d-v2.2.0/ROC_Toolbox_CAXA3D_v2.2.0.zip",
-  "url_github": "https://github.com/RocHuangp/ROC_Toolbox_CAXA3D_Release/releases/download/v2.2.0/ROC_Toolbox_CAXA3D_v2.2.0.zip"
+  "latest": "2.3.0.0",
+  "sha256": "A532238210205EA50FE70CC9999B64BC79B19567F046CFE7D35F8AFA20EE657C",
+  "notes": "v2.3.0：新增 PLM 属性批量匹配与反写，支持 Excel/CSV 和 CAXA PLM 数据源。",
+  "url_gitee": "https://gitee.com/rochuangpeng/ROC_Toolbox_Release/releases/download/caxa3d-v2.3.0/ROC_Toolbox_CAXA3D_v2.3.0.zip",
+  "url_github": "https://github.com/RocHuangp/ROC_Toolbox_CAXA3D_Release/releases/download/v2.3.0/ROC_Toolbox_CAXA3D_v2.3.0.zip"
 }

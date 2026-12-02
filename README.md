@@ -28,7 +28,7 @@ EXB转PDF
 
 | 产品 | 适用平台 | 最新版本 | 安装包 |
 |---|---|---|---|
-| ROC工具箱 for CAXA 3D（实体设计） | CAXA 3D 实体设计 x64 | v2.5.2 | [下载](installers/ROC_Toolbox_CAXA3D_v2.5.2.zip) |
+| ROC工具箱 for CAXA 3D（实体设计） | CAXA 3D 实体设计 x64 | v2.5.3 | [下载](installers/ROC_Toolbox_CAXA3D_v2.5.3.zip) |
 | ROC工具箱 for CAXA 电子图板（工程图） | CAXA CAD 电子图板 2027 x64 | v1.0 | [下载](installers/ROC_Toolbox_CAXADraft_v1.0.zip) |
 
 每个安装包同目录附有 `.sha256.txt` 校验文件；也可在 [Releases](../../releases) 中下载历史版本。
@@ -46,8 +46,12 @@ v1.3.6 起支持**在线更新**：启动 CAXA 后自动静默检查（24 小时
 
 ## 版本
 
-- CAXA 3D：v2.5.2
+- CAXA 3D：v2.5.3
 - 电子图板：v1.0
+
+## v2.5.3 更新
+
+- 更新安装完成后清除静默检查节流时间戳，重启 CAXA 会立即复核版本，无需等 24 小时或手动点检查更新
 
 ## v2.5.2 更新
 

@@ -2,6 +2,6 @@
     "latest":  "2.5.0.0",
     "sha256":  "10959EC6844DF2ED9D1D499BD9688FE9C0C5D93599A5B209890CD5F4298FA220",
     "notes":  "v2.5.0 更新\n新增“零件归零”：选中零件后一键把锚点移动到全局坐标零点\n新增“零件摆正”：选中零件后清除旋转，使零件朝向与全局坐标系平行\n包容块/包容柱/包容球名称跟随源零件：源零件改名后，执行任意 ROC 工具箱命令自动同步名称\n包容柱/包容球尺寸改用面级网格顶点计算，修复尺寸偏大的问题\n包容体模式跟随当前环境选项设置（工程模式或创新模式），不再弹出模式提示",
-    "url_gitee":  "https://gitee.com/rochuangpeng/ROC_Toolbox_Release/raw/main/installers/ROC_Toolbox_CAXA3D_v2.5.0.zip",
+    "url_gitee":  "https://gitee.com/rochuangpeng/ROC_Toolbox_Release/releases/download/caxa3d-v2.5.0/ROC_Toolbox_CAXA3D_v2.5.0.zip",
     "url_github":  "https://github.com/RocHuangp/ROC_Toolbox_CAXA3D_Release/releases/download/v2.5.0/ROC_Toolbox_CAXA3D_v2.5.0.zip"
 }

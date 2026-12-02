@@ -1,7 +1,7 @@
 {
-  "latest": "2.5.1.0",
-  "notes": "修复：更新完成后仍反复提示有更新的问题（版本资源中的固定版本号未同步，导致插件始终认为自己是旧版）。本版包含 2.5.0 全部功能：零件归零、零件摆正、包容体名称跟随源零件、包容柱/球尺寸修复。",
-  "sha256": "0E844CA404BD1B805BA010B4E682FC6DB14D06EB80F8BBD008B7DBDE3A89D375",
-  "url_gitee": "https://gitee.com/rochuangpeng/ROC_Toolbox_Release/releases/download/caxa3d-v2.5.1/ROC_Toolbox_CAXA3D_v2.5.1.zip",
-  "url_github": "https://github.com/RocHuangp/ROC_Toolbox_CAXA3D_Release/releases/download/v2.5.1/ROC_Toolbox_CAXA3D_v2.5.1.zip"
+  "latest": "2.5.2.0",
+  "notes": "本版与 2.5.1 功能一致，仅版本号递增。2.5.1 已修复“更新后仍反复提示有更新”的问题；本版包含零件归零、零件摆正、包容体名称跟随源零件等功能。",
+  "sha256": "6DFF7726A85B364FB95A6087C2674922A7ACF95E57EFE184B5E6AC5A23D0EE5E",
+  "url_gitee": "https://gitee.com/rochuangpeng/ROC_Toolbox_Release/releases/download/caxa3d-v2.5.2/ROC_Toolbox_CAXA3D_v2.5.2.zip",
+  "url_github": "https://github.com/RocHuangp/ROC_Toolbox_CAXA3D_Release/releases/download/v2.5.2/ROC_Toolbox_CAXA3D_v2.5.2.zip"
 }

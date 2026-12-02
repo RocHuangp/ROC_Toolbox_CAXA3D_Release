@@ -1,23 +1,62 @@
-# ROC工具箱 for CAXA 3D
+# ROC工具箱 安装包发布
 
-本仓库仅用于发布 ROC工具箱 的安装包。
+本仓库仅发布 ROC工具箱 的**二进制安装包**。
 
 随机上色
-<img width="2545" height="1496" alt="随机上色" src="https://github.com/user-attachments/assets/6c78676d-c48a-48bd-a105-6b9bbfa7c625" />
+![输入图片说明](%E9%9A%8F%E6%9C%BA%E4%B8%8A%E8%89%B2.gif)
+
 批量隐藏显示标准件
-<img width="2545" height="1496" alt="批量隐藏显示标准件" src="https://github.com/user-attachments/assets/a804a0d6-9e3f-4f42-9b71-535f2aab2371" />
-EXB转PDF
-<img width="2545" height="1496" alt="EXB转PDF" src="https://github.com/user-attachments/assets/e98eecfe-c5ba-4a49-affb-e7384969e47d" />
+![输入图片说明](%E6%89%B9%E9%87%8F%E9%9A%90%E8%97%8F%E6%98%BE%E7%A4%BA%E6%A0%87%E5%87%86%E4%BB%B6.gif)
+
 零部关联工程图批量转PDF
-<img width="2545" height="1496" alt="零部关联工程图批量转PDF" src="https://github.com/user-attachments/assets/70cedc4b-0ef3-4b1f-98f5-fa2267adc1e3" />
+![输入图片说明](%E9%9B%B6%E9%83%A8%E5%85%B3%E8%81%94%E5%B7%A5%E7%A8%8B%E5%9B%BE%E6%89%B9%E9%87%8F%E8%BD%ACPDF.gif)
+
+EXB转PDF
+![输入图片说明](EXB%E8%BD%ACPDF.gif)
+
+限制面提取
+![输入图片说明](%E9%99%90%E5%88%B6%E9%9D%A2%E6%8F%90%E5%8F%96.gif)
+
+提取曲面
+![输入图片说明](%E6%8F%90%E5%8F%96%E6%9B%B2%E9%9D%A2.gif)
+
+提取外壳
+![输入图片说明](%E6%8F%90%E5%8F%96%E5%A4%96%E5%A3%B3.gif)
 
 
-## 下载
+## 产品与下载
 
-当前最新版本：v2.4.1（前往 [Releases](../../releases) 查看全部版本）：
+| 产品 | 适用平台 | 最新版本 | 安装包 |
+|---|---|---|---|
+| ROC工具箱 for CAXA 3D（实体设计） | CAXA 3D 实体设计 x64 | v2.5.0 | [下载](installers/ROC_Toolbox_CAXA3D_v2.5.0.zip) |
+| ROC工具箱 for CAXA 电子图板（工程图） | CAXA CAD 电子图板 2027 x64 | v1.0 | [下载](installers/ROC_Toolbox_CAXADraft_v1.0.zip) |
 
-- `ROC_Toolbox_CAXA3D_vX.Y.Z.zip` —— 安装包
-- `ROC_Toolbox_CAXA3D_vX.Y.Z.zip.sha256.txt` —— SHA-256 校验值
+每个安装包同目录附有 `.sha256.txt` 校验文件；也可在 [Releases](../../releases) 中下载历史版本。
+
+## 安装
+
+- CAXA 3D：解压后右键以管理员身份运行 `install.bat`（实体设计）。
+- 电子图板：解压后双击 `install.bat`（无需管理员权限）。
+
+安装前请关闭 CAXA。卸载请运行安装包内的 `uninstall.bat`。
+
+v1.3.6 起支持**在线更新**：启动 CAXA 后自动静默检查（24 小时一次），也可在工具栏点“检查更新”手动升级。v2.2.0 起，更新包下载完成后会先确认是否关闭 CAXA 3D，确认后自动关闭并安装，安装完成可一键重新打开 CAXA。安装位置保持在 CAXA 安装目录，更新时自动请求管理员权限。
+
+详细功能与命令说明见安装包内附文档。
+
+## 版本
+
+- CAXA 3D：v2.5.0
+- 电子图板：v1.0
+
+## v2.5.0 更新
+
+- 新增“零件归零”：选中零件后一键把锚点移动到全局坐标零点
+- 新增“零件摆正”：选中零件后清除旋转，使零件朝向与全局坐标系平行
+- 包容块/包容柱/包容球名称跟随源零件：源零件改名后，执行任意 ROC 工具箱命令自动同步名称
+- 包容柱/包容球尺寸改用面级网格顶点计算，修复尺寸偏大的问题
+- 包容体模式跟随当前环境选项设置（工程模式或创新模式），不再弹出模式提示
+- 新增“零件归零”“零件摆正”按钮图标
 
 ## v2.4.1 更新
 
@@ -55,28 +94,10 @@ EXB转PDF
 - 关闭前会提示待关闭窗口数量；若存在未保存修改的窗口，会额外警告并默认不继续
 - 按钮仅在打开两个以上窗口时可用
 
-## 安装
+## v1.3.5 更新
 
-1. 解压下载的 zip 包
-2. 关闭所有 CAXA 3D 窗口
-3. 右键 `install.bat`，选择“以管理员身份运行”
-4. 启动 CAXA 3D，插件会自动出现在“ROC工具箱”面板
+- 打开对话框：进入文件夹时先立即显示列表，零件/部件识别改为异步执行，大目录不再卡顿
+- 新增识别进度条与进度文本（已识别数/总数、百分比）
+- 识别结果按文件时间与大小缓存，未变化不重复识别
 
-v1.3.6 起支持**在线更新**：启动 CAXA 后自动静默检查（24 小时一次），也可在工具栏点“检查更新”手动升级。
-
-## 环境要求
-
-- CAXA 3D 实体设计 2024 及以上版本（x64）
-- Windows 10 / 11
-
-## 文件校验
-
-```powershell
-certutil -hashfile ROC_Toolbox_CAXA3D_v2.4.1.zip SHA256
-```
-
-## 说明
-
-- 第三方扩展工具，与宿主软件官方无关联
-- 个人非商用免费使用
-- 商用授权与功能定制请联系：191232796@qq.com
+安装包与源码分离发布；如需问题反馈，请在仓库 Issues 中说明版本号与现象。

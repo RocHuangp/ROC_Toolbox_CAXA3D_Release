@@ -1,7 +1,7 @@
 {
-    "latest":  "2.5.0.0",
-    "sha256":  "10959EC6844DF2ED9D1D499BD9688FE9C0C5D93599A5B209890CD5F4298FA220",
-    "notes":  "v2.5.0 更新\n新增“零件归零”：选中零件后一键把锚点移动到全局坐标零点\n新增“零件摆正”：选中零件后清除旋转，使零件朝向与全局坐标系平行\n包容块/包容柱/包容球名称跟随源零件：源零件改名后，执行任意 ROC 工具箱命令自动同步名称\n包容柱/包容球尺寸改用面级网格顶点计算，修复尺寸偏大的问题\n包容体模式跟随当前环境选项设置（工程模式或创新模式），不再弹出模式提示",
-    "url_gitee":  "https://gitee.com/rochuangpeng/ROC_Toolbox_Release/releases/download/caxa3d-v2.5.0/ROC_Toolbox_CAXA3D_v2.5.0.zip",
-    "url_github":  "https://github.com/RocHuangp/ROC_Toolbox_CAXA3D_Release/releases/download/v2.5.0/ROC_Toolbox_CAXA3D_v2.5.0.zip"
+  "latest": "2.5.1.0",
+  "notes": "修复：更新完成后仍反复提示有更新的问题（版本资源中的固定版本号未同步，导致插件始终认为自己是旧版）。本版包含 2.5.0 全部功能：零件归零、零件摆正、包容体名称跟随源零件、包容柱/球尺寸修复。",
+  "sha256": "0E844CA404BD1B805BA010B4E682FC6DB14D06EB80F8BBD008B7DBDE3A89D375",
+  "url_gitee": "https://gitee.com/rochuangpeng/ROC_Toolbox_Release/releases/download/caxa3d-v2.5.1/ROC_Toolbox_CAXA3D_v2.5.1.zip",
+  "url_github": "https://github.com/RocHuangp/ROC_Toolbox_CAXA3D_Release/releases/download/v2.5.1/ROC_Toolbox_CAXA3D_v2.5.1.zip"
 }
